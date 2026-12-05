@@ -1,0 +1,15 @@
+{
+  "name": "windows-mcp",
+  "owner": {
+    "name": "ZuanCrisp"
+  },
+  "description": "MCP server that lets Claude control Windows: apps, windows, files, shell and screen (runs via uvx windows-mcp serve).",
+  "plugins": [
+    {
+      "name": "windows-mcp",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "MCP server that lets Claude control Windows: apps, windows, files, shell and screen (runs via uvx windows-mcp serve)."
+    }
+  ]
+}
